@@ -13,7 +13,7 @@
 ; Jean-Francois Fabre (JOTD) 25 May 2023. Check out his work on transcoding Galaxian to the Neo Geo and Amiga!
 ;
 ; Be sure to check out my reverse engineering work for Robotron 2084, Scramble and Berzerk too, 
-; at http://seanriddle.com/robomame.asm, http://seanriddle.com/scramble.asm and http://seanriddle.com/berzerk.asm respectively.
+; at https://github.com/ScottTunstall/Robotron2084, https://github.com/ScottTunstall/Scramble and https://github.com/ScottTunstall/Berzerk respectively.
 ;
 ; Finally:
 ; If you'd like to show appreciation for this work by buying me a coffee, feel free: https://ko-fi.com/scotttunstall
