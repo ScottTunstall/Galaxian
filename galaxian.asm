@@ -261,13 +261,13 @@ DIP_SWITCH_5_STATE                  EQU $401F         ; holds cached state of di
 OBJRAM_BACK_BUF                     EQU $4020            
 OBJRAM_BACK_BUF_SPRITES             EQU $4060 
 
-//struct INFLIGHT_ALIEN_SPRITE
-//{
-//   BYTE Y;                      
-//   BYTE Code;                   // bits 0..5: sprite frame. bit 6 set = XFlip. bit 7 set = YFlip
-//   BYTE Colour;
-//   BYTE X;                      
-//} - sizeof(INFLIGHT_ALIEN_SPRITE) is 4 bytes
+struct INFLIGHT_ALIEN_SPRITE
+{
+    BYTE Y;                      
+    BYTE Code;                   // bits 0..5: sprite frame. bit 6 set = XFlip. bit 7 set = YFlip
+    BYTE Colour;
+    BYTE X;                      
+} - sizeof(INFLIGHT_ALIEN_SPRITE) is 4 bytes
 
 
 OBJRAM_BACK_BUF_BULLETS             EQU $4080
@@ -584,8 +584,7 @@ ENEMY_BULLETS_END                   EQU $42A5
 ;
 ;  
 
-;
-; struct INFLIGHT_ALIEN
+struct INFLIGHT_ALIEN
 {
   0    BYTE IsActive;                        // Set to 1 when the alien is to be processed. 
   1    BYTE IsDying;                         // Set to 1 when the alien is in the process of exploding.
@@ -625,6 +624,10 @@ ENEMY_BULLETS_END                   EQU $42A5
 INFLIGHT_ALIENS                     EQU $42B0
 INFLIGHT_ALIENS_END                 EQU $43AF
 
+
+;
+; GAME CODE BEGINS HERE!
+;
 
 0000: AF            xor  a
 0001: 32 01 70      ld   ($7001),a           ; write to regen NMIon
